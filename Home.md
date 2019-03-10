@@ -1,1 +1,4 @@
 Welcome to the cert_validator_java wiki!
+
+# Configuração do projeto
+Colaboradores, utilizem a [wiki](https://github.com/alexferreiradev/cert_validator_java/wiki/Configura%C3%A7%C3%A3o-do-projeto) para preparar seu ambiente e não perder tempo tentando configurar os requisitos para execução do projeto. Caso alterem algum passo, favor alterar a wiki da mesma forma.
