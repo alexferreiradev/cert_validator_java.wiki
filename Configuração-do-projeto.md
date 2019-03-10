@@ -1,0 +1,16 @@
+O projeto é um software que irá rodar na plataforma java web. Consiste de um site que terá páginas para facilitar na validação de certificados.
+
+# Requisitos
+Completar...
+
+# Ambiente
+Completar...
+
+# Execução de testes
+Completar...
+
+# Geração de war
+Completar...
+
+# Deploy em site host
+Completar...
